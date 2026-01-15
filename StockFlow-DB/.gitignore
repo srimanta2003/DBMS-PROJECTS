@@ -1,0 +1,106 @@
+# Git Ignore File for StockFlow DB
+
+# Database backup files
+*.sql.bak
+*.sql.gz
+*.sql.backup
+backup/
+backups/
+*.dump
+
+# Sensitive files
+.env
+.env.local
+.env.*.local
+secrets/
+credentials/
+keys/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+# System files
+Thumbs.db
+.directory
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.pid
+
+# Node dependencies (if used with JavaScript tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS-specific
+.Windows
+.Linux
+.Mac
+
+# Local configuration files
+local_config.ini
+development.conf
+test_data/
+
+# Application cache
+cache/
+temp/
+.cache/
+
+# Generated documentation
+docs/_build/
+site/
+
+# Compiled files
+*.o
+*.so
+*.pyc
+
+# Distribution directories
+dist/
+build/
+*.egg-info/
+
+# IDE specific files
+.classpath
+.project
+.settings/
+
+# Lock files (use VERSION CONTROL for dependencies)
+*.lock
+
+# Binaries
+bin/
+obj/
+
+# Keep important files
+!.gitkeep
+!README.md
+!LICENSE
+
+# Large files
+*.iso
+*.img
+*.dmg
+*.exe
+
+# Compiled SQL
+*.prql
+*.qmd
